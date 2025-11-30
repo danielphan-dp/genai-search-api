@@ -1,0 +1,70 @@
+# This file specifies files that are *not* uploaded to Google Cloud
+# using gcloud. It follows the same syntax as .gitignore.
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments (important - don't upload local venv!)
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files with secrets
+.env
+.env.local
+.env.*.local
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Testing
+tests/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Git
+.git/
+.gitignore
+
+# Documentation and specs (not needed in runtime)
+*.md
+!README.md
+specs/
+docs/
+
+# Scripts (not needed in runtime)
+scripts/
+
+# Docker files (Cloud Build handles this)
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Cloud Build config (not needed in container)
+cloudbuild.yaml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
